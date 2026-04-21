@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+reportlab
+matplotlib
+seaborn
+numpy
+pandas
+polygon-api-client
+statsmodels
+scipy
